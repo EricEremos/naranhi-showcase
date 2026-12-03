@@ -1,0 +1,34 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "나란히 approved design frames (figma-exports, 2 Dec 2026), reader names painted out",
+ "files": {
+  "naranhi-feature-1-20261203.png": {
+   "bytes": 456623,
+   "sha256": "594e87d993eb72e8d2cbc458c4cc4a19e3b93cde8c0ca9d6e6abcddb605702f4"
+  },
+  "naranhi-feature-2-20261203.png": {
+   "bytes": 256300,
+   "sha256": "eeb92b4035054936080b95b685fb01c0f1dfaa0e6973c0fa71529b5c9a4ebb22"
+  },
+  "naranhi-film-20261203-9x16.mp4": {
+   "bytes": 5197785,
+   "sha256": "1daa2bc9eccd0f535d0a46f7dfa5b238a156e08a9e5b74f8e6af814834a6f935"
+  },
+  "naranhi-film-20261203.mp4": {
+   "bytes": 4984823,
+   "sha256": "860f8bc75a2c4d350d97ed48c987c8561b53706369dc8af0eb7ce86ec58b5027"
+  },
+  "naranhi-hero-20261203.png": {
+   "bytes": 204611,
+   "sha256": "81b21a4b418f499f7313ec73d7874878f2dd6dfad81798c73ebdc32d94253b7b"
+  },
+  "naranhi-poster-20261203.png": {
+   "bytes": 336885,
+   "sha256": "4ef630cb4934e0e4260671fa49cb209ab33f5746311b83658a70103fa01a5a6f"
+  },
+  "naranhi-teaser-20261203.gif": {
+   "bytes": 2367501,
+   "sha256": "62beeba32ff996f2d6a90efc21253a3f7b3133d82cce00350242a709241fb794"
+  }
+ }
+}
