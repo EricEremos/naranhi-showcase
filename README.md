@@ -2,7 +2,7 @@
 
 ![“Read together, day by day.” Naranhi’s light and dark reading screens show 14 days inside a wreath of leaves.](assets/cover-2027-01.jpg)
 
-I built a private reading app for two people following the same monthly plan through Proverbs and Psalms. A day is marked when both readers finish. Each person can undo a tap, and a missed day leaves a gap without resetting anyone’s progress.
+I built Naranhi for two people reading Proverbs and Psalms together on different schedules. You share a monthly plan, and the day gets its mark when both of you finish. Either reader can undo a tap. Miss a day and there’s a gap on the calendar. Everything you’ve read together still counts.
 
 <details>
 <summary>See the screens</summary>
